@@ -1,0 +1,117 @@
+ .first h1{
+    color:darkorange;
+    font-size:40px;
+    text-shadow:3px 2px black ;
+    text-decoration:overline dotted white ;
+     text-decoration:underline dotted white ;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    background-color:  aquamarine;
+    border-radius:20px;
+    border-style:  dashed;
+    border-color: black;
+    padding:12px;
+    text-align: center;
+    margin-right:30px;
+    margin-left:30px;
+    outline-style:solid;
+    outline-width: 5px;
+    outline-color: deeppink;
+ }
+ .first p{
+    color:rgb(21, 14, 6);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background:linear-gradient(to top,rgb(160, 160, 249),rgb(224, 53, 237),#ebcb2a);
+    border-radius:10px;
+    border-style:dashed;
+    border-color: black;
+    padding: 12px;
+    font-weight:15px;
+    outline-style:solid;
+    outline-width: 5px;
+    outline-color:yellow;
+    text-transform: capitalize;
+    text-align: justify;
+    text-indent: 20px;
+    letter-spacing:2px;
+ }
+ span{
+    font-size:18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(25, 171, 17);
+    text-decoration:underline dotted black ;
+ }
+ .second h1{
+    color:darkorange;
+    font-size:40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight:15px;
+    background: linear-gradient(to top,rgb(160, 160, 249),rgb(224, 53, 237),#ebcb2a);
+    border-radius:20px;
+    border-style:dashed;
+    border-color: black;
+    padding:12px;
+    text-align: center;
+    margin: 18px ;
+    outline-style:solid;
+    outline-width: 5px;
+    outline-color: deeppink;
+    text-shadow:3px 2px black ;
+    text-decoration:overline dotted white ;
+     text-decoration:underline dotted white ;
+ }
+ .second >p{
+    color:rgb(27, 18, 8); 
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: aquamarine;
+    border-radius:10px;
+    border-style:  dashed;
+    border-color: black;
+    padding: 12px;
+    font-weight:10px;
+    outline-style:solid;
+    outline-width: 5px;
+    outline-color:yellow;
+    text-transform: capitalize;
+    text-align: justify;
+    direction: rtl;
+    word-spacing: 2px;
+ }
+ .second{
+    border-style: groove;
+    border-color: darkorchid;
+    border-radius:10px;
+    background-color: burlywood;
+    border-width: 5px;
+    padding:10px;
+    background-image: url(https://www.pariscityvision.com/library/image/5165.jpg);
+ } 
+    background:cover;
+    width:100%;
+    float:right;
+    float:top;
+    margin-left: 10px;
+    margin-right: 10px;
+ }
+ .first {
+    border-style:groove;
+    border-color: darkorchid;
+    border-radius:10px;
+    background-color: burlywood;
+    border-width:5px;
+    padding:10px;
+    width: 30%;
+    margin-left: 10px;
+    margin-right: 10px;
+ }
+ .second  img{
+    border-radius:90% ;
+ }
+ .whole{
+    border-style: solid;
+    background-image: url(https://www.pariscityvision.com/library/image/5165.jpg);
+ }
+
+ 
+ 
+
